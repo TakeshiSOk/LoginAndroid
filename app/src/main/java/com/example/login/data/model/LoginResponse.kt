@@ -1,0 +1,5 @@
+package com.example.login.data.model
+
+data class LoginResponse(
+    val accessToken: String
+)
